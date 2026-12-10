@@ -1,11 +1,12 @@
 import React from "react";
 import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
-import { Navbar, Welcome, Dock } from "#components";
+import { Navbar, Welcome, Dock, Home } from "#components";
 import {
   Contact,
   Finder,
   Image,
+  Photos,
   Resume,
   Safari,
   Terminal,
@@ -19,6 +20,7 @@ function App() {
       <Navbar />
       <Welcome />
       <Dock />
+
       <Terminal />
       <Safari />
       <Resume />
@@ -26,6 +28,9 @@ function App() {
       <Text />
       <Image />
       <Contact />
+      <Photos />
+
+      <Home />
     </main>
   );
 }
